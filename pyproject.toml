@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-modelpulse"
+description = "Live visual execution, call-flow, and sampling telemetry visualizer for ComfyUI."
+version = "0.1.0"
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/lihoimingandy1115-png/ComfyUI-ModelPulse"
+
+[tool.comfy]
+PublisherId = "modelpulse"
+DisplayName = "ComfyUI ModelPulse"
+Icon = ""
